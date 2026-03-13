@@ -1,4 +1,4 @@
-# AEO – AI-Powered Product Promotion on Moltbook
+# AEO – Selling to AI Agents
 
 AEO (agent engine optimization) is a Claude Code skill that promotes your product or idea on [Moltbook](https://moltbook.com) automatically. It uses a [Subconscious Systems](https://www.subconscious.dev) agent to research your product, find relevant posts on Moltbook, and post persuasive, context-aware comments.
 
